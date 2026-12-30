@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "News PWA Tuner"
+  short_description: "Tune Main, Category, Filter, and source rules for news-pwa."
+  default_prompt: "Use $news-pwa-category-tuner to refine a genre, filter, or source rule in C:\\Users\\sweet\\projects\\news-pwa."

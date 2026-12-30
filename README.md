@@ -252,3 +252,9 @@
 - `http://127.0.0.1:8000`
 
 表示確認時は、script version や service worker のキャッシュ更新が必要になることがあります。
+
+## Codex スキルの復旧
+
+実働スキルは `C:\Users\sweet\.codex\skills\news-pwa-category-tuner` に置き、このリポジトリの [`skills/news-pwa-category-tuner`](skills/news-pwa-category-tuner/) は復旧用コピーとして二重管理します。実働版を更新したら、復旧用コピーにも反映してください。
+
+復旧時は、リポジトリ内の `news-pwa-category-tuner` フォルダーを丸ごと `%USERPROFILE%\.codex\skills` にコピーしてください。
